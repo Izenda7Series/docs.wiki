@@ -54,6 +54,7 @@ _The initial structure of the Izenda 7 Wiki was created in an effort to port the
 
 # Page Formatting
 ## RST Overview
+* For a more detailed list of RST Capabilities, visit [David Goodger's RST Specifications](http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html).
 ### Title 
 * CREATES SIDE PANEL CLICKABLE LINK <br>
 `   My Title `<br>
