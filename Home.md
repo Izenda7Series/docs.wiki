@@ -47,3 +47,7 @@ _The initial structure of the Izenda 7 Wiki was created in an effort to port the
 * Izenda's custom CSS is located at ./_static/css/custom.css
 * To modify the navigation pane:
   * div.wy-side-nav-search
+
+### Modifying Logo Image and Favicon
+* Logo images and favicons are set within your conf.py file.
+  * Locate the resource that you would like to define and un-comment it within the file. For instance, if I wish to add a logo to the theme, I would find un-comment "html_logo" and modify it to say "html_logo = 'image/global/logo.png'"
