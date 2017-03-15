@@ -106,26 +106,5 @@ Alternatively, <br>
 `| x  | y  | z  |` <br>
 `+----+----+----+` <br>
 
-# Modifying the contents  of Izenda 7's Documentation
-## Prerequisites
-* Ensure that Python and Sphinx are installed
-* Clone/checkout a branch of the documentation on GitHub.
-## Updating Documentation
-If these steps are not taken, your changes will not take effect. 
-1. On your Windows machine, open powershell/Cygwin and navigate to the directory of the wiki on your current machine. e.g. C:\source\documentation
-2. Edit an RST file located within this directory with your favorite text editor. SAVE.
-3. Return to your command line. Ensure that you are in the directory containing your branch (e.g., C:\source\documentation). Both examples below assume everything is in the "documentation" folder and you are one level above that.
-* The following command runs Sphinx’s makefile (located in our main project directory) and we are telling it to build our solution at html. Other formats are available including pdf.
-
-`.\make.bat html documentation .\documentation\ `
-
-* You can also run your command manually, as follows:
-
-`sphinx-build -b html documentation documentation/html`
-
-4. Refresh your web page.
-5. If no noticeable changes occur, run `.\make.bat clean` to clean your solution and repeat steps 3 and 4.
-6. Push changes.
-
-
-
+# Modifying the contents of Izenda 7's Documentation
+* Refer to [Readme](https://github.com/Izenda7Series/docs/blob/master/README.md)
