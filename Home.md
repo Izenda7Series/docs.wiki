@@ -2,10 +2,15 @@ Welcome to the docs wiki!
 
 _The following documentation is about the structure of Izenda 7's Wiki Documentation hosted at https://www.izenda.com/docs/ ._
 
+##### Table of Contents  
+* [File Structure](#structural-guidelines) 
+* [Styling Guidelines](#styling-guidelines)
+* [Page Formatting](#page-formatting)
+* [Modifying the contents of Izenda 7's Documentation](#modifying-the-contents-of-izenda-7s-documentation)
 
-# Structure
+# Structural Guidelines
 
-## Initial Structure
+## Legacy Structure
 _The initial structure of the Izenda 7 Wiki was created in an effort to port the content from one platform (MediaWiki) to another (Sphinx). This structure includes modifications to the Wiki before 03/15/17._
 * _build  
 * _static : Defines a location for images and Custom CSS
@@ -20,7 +25,7 @@ _The initial structure of the Izenda 7 Wiki was created in an effort to port the
 * ui : Defines pages for the [User Guide](https://www.izenda.com/docs/ui/.user_guide.html) and the [Administrator Guide](https://www.izenda.com/docs/ui/.administrator_guide.html)
 
 
-## Structural Guidelines
+## New Structure
 ### Images
 * All images are located at ./_static/images
 * When adding an image to this file structure, adhere to the following convention
@@ -37,13 +42,13 @@ _The initial structure of the Izenda 7 Wiki was created in an effort to port the
   * Within the category folder, create a folder for your topic. For instance, if you are adding a topic for really awesome things you can do with Izenda, create a folder labeled "Really_Awesome_Things_You_Can_Do_With_Izenda"
 * To reference a page within a page, refer to the guidelines found [here](http://www.sphinx-doc.org/en/stable/markup/inline.html)
 
-## Styling Guidelines
+# Styling Guidelines
 
-### Sphinx Styling
+## Sphinx Styling
 * Sphinx uses prebuilt themes to style your Wiki page
 * For more information, refer to the guide found [here.](http://www.sphinx-doc.org/en/stable/theming.html)
 
-### Modifying Izenda's CSS
+## Modifying Izenda's CSS
 * Izenda's custom CSS is located at ./_static/css/custom.css
 * To modify the navigation pane:
   * div.wy-side-nav-search
