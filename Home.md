@@ -6,7 +6,7 @@ _The following documentation is about the structure of Izenda 7's Wiki Documenta
 * [File Structure](#structural-guidelines) 
 * [Styling Guidelines](#styling-guidelines)
 * [Page Formatting](#page-formatting)
-* [Downloading and Installing A Local Copy of Izenda 7's Documentation](#downloading-and-installing-a-local-copy-of-izenda 7s-documentation)
+* [Downloading A Copy of Izenda Documentation](#downloading-a-copy-of-izenda-documentation)
 
 # Structural Guidelines
 
@@ -112,7 +112,7 @@ Alternatively, <br>
 `| x  | y  | z  |` <br>
 `+----+----+----+` <br>
 
-# Downloading and Installing A Local Copy of Izenda 7's Documentation
+# Downloading A Copy of Izenda Documentation
 * Refer to [Readme](https://github.com/Izenda7Series/docs/blob/master/README.md)
 * Refer to [Sphinx Installation and Usage Video](https://www.youtube.com/watch?v=ouHVkMo3gwE)
 * Refer to [Sphinx Documentation](http://www.sphinx-doc.org/en/stable/contents.html)
