@@ -6,7 +6,7 @@ _The following documentation is about the structure of Izenda 7's Wiki Documenta
 * [File Structure](#structural-guidelines) 
 * [Styling Guidelines](#styling-guidelines)
 * [Page Formatting](#page-formatting)
-* [Downloading and Installing A Local Copy of Izenda 7's Documentation](#downloading-and-installing-a-local-copy-of-izenda 7's-documentation)
+* [Downloading and Installing A Local Copy of Izenda 7's Documentation](#downloading-and-installing-a-local-copy-of-izenda 7s-documentation)
 
 # Structural Guidelines
 
