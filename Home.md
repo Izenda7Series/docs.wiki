@@ -1,4 +1,4 @@
-Welcome to the docs wiki!
+Welcome to the Documentation Wiki!
 
 _The following documentation is about the structure of Izenda 7's Wiki Documentation hosted at https://www.izenda.com/docs/ ._
 
@@ -6,7 +6,7 @@ _The following documentation is about the structure of Izenda 7's Wiki Documenta
 * [File Structure](#structural-guidelines) 
 * [Styling Guidelines](#styling-guidelines)
 * [Page Formatting](#page-formatting)
-* [Modifying the contents of Izenda 7's Documentation](#modifying-the-contents-of-izenda-7s-documentation)
+* [Downloading and Installing A Local Copy of Izenda 7's Documentation](#Downloading-and-Installing-A-Local-Copy-of-Izenda 7's-Documentation)
 
 # Structural Guidelines
 
@@ -112,7 +112,7 @@ Alternatively, <br>
 `| x  | y  | z  |` <br>
 `+----+----+----+` <br>
 
-# Modifying the contents of Izenda 7's Documentation
+# Downloading and Installing A Local Copy of Izenda 7's Documentation
 * Refer to [Readme](https://github.com/Izenda7Series/docs/blob/master/README.md)
 * Refer to [Sphinx Installation and Usage Video](https://www.youtube.com/watch?v=ouHVkMo3gwE)
 * Refer to [Sphinx Documentation](http://www.sphinx-doc.org/en/stable/contents.html)
