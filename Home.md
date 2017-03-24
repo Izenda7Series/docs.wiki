@@ -114,3 +114,5 @@ Alternatively, <br>
 
 # Modifying the contents of Izenda 7's Documentation
 * Refer to [Readme](https://github.com/Izenda7Series/docs/blob/master/README.md)
+* Refer to [Sphinx Installation and Usage Video](https://www.youtube.com/watch?v=ouHVkMo3gwE)
+* Refer to [Sphinx Documentation](http://www.sphinx-doc.org/en/stable/contents.html)
