@@ -1,5 +1,3 @@
-Welcome to the Documentation Wiki!
-
 _The following documentation is about the structure of Izenda 7's Wiki Documentation hosted at https://www.izenda.com/docs/ ._
 
 ##### Table of Contents  
